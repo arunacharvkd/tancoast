@@ -1,0 +1,5 @@
+{
+  "name": "TanCoast Admin Dashboard",
+  "description": "An admin dashboard for the shoe selling company TanCoast. It allows users to log in and manage a list of shoes, including viewing, adding, and updating shoe details.",
+  "requestFramePermissions": []
+}
